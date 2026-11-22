@@ -27,12 +27,13 @@
 ### openai.com / help.openai.com / learn.chatgpt.com
 - URL: https://openai.com/news
 - URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-- URL: https://openai.com/chatgpt/pricing
+- URL: https://chatgpt.com/pricing
 - URL: https://learn.chatgpt.com/docs/changelog
 - 検索キーワード: `ChatGPT release notes 2026` / `ChatGPT pricing 2026` / `site:learn.chatgpt.com changelog 2026`
 - 取得方法: **WebSearch を先に**。01 ではオリジン403またはゲートウェイ拒否
 - 注目点: プラン料金、機能改名、提供終了（Sora 等）
 - 備考: WebFetch が通ったら一次に昇格してよい。通るまでは「届いた」と書かない
+- 備考: 2026-11-23 に help.openai.com（release notes・記事 20001354）と chatgpt.com/pricing が WebFetch で本文取得できた。`openai.com/chatgpt/pricing` は 301 で `chatgpt.com/pricing` へ転送
 
 ---
 
