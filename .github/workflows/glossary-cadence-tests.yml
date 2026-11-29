@@ -1,0 +1,21 @@
+# 調査間隔の判定。用語の本文更新とは別に、判定が変わったらここで落とす。
+name: glossary-cadence-tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/glossary-cadence.py"
+      - "tests/**"
+      - ".last-check-state.md"
+      - ".github/workflows/glossary-cadence-tests.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 調査間隔の判定を検査する
+        run: python3 -m unittest discover -s tests -v
